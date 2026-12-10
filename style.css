@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    text-align: center;
+    background-color: #0F172A;
+}
+h1{
+    color: #F8FAFC;
+}
+h2{
+    color: #F8FAFC;
+}
+#restart{
+    
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 12px 24px;
+    font-size: 20px;
+    cursor: pointer;
+}
+#high_score{
+    display: none;
+    position: fixed;
+    top: 43%;
+    left: 50%;
+    transform: translate(-43%, -48%);
+    font-size: 28px;
+}
+
+#gameCanvas{
+    background-color: #1E293B;
+    margin: 30px;
+    border: 2px solid #475569;
+}
